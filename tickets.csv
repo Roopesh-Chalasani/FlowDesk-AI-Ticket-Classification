@@ -1,0 +1,90 @@
+text,category
+My internet is not working since morning,Technical
+Application crashes whenever I try to login,Technical
+Website is extremely slow today,Technical
+Unable to connect to the server,Technical
+Error 500 appears when submitting the form,Technical
+App freezes after update,Technical
+Notifications are not working on my phone,Technical
+Unable to install the latest version of the app,Technical
+Video call feature not working,Technical
+System logs me out automatically,Technical
+Payment was deducted twice from my account,Billing
+Incorrect amount charged on my credit card,Billing
+I was billed even after canceling the subscription,Billing
+Invoice shows extra charges,Billing
+Refund not processed yet,Billing
+Payment failed but amount deducted,Billing
+Charged for a service I did not use,Billing
+Need invoice for last month,Billing
+Wrong tax applied in billing,Billing
+Subscription renewal charged early,Billing
+Unable to reset my account password,Account
+How do I change my registered email address?,Account
+Account locked due to multiple failed attempts,Account
+Need to update my phone number,Account
+Unable to verify my email,Account
+Forgot my username,Account
+Two-factor authentication not working,Account
+Want to delete my account permanently,Account
+Profile details not updating,Account
+Security alert on my account,Account
+My internet drops frequently,Technical
+App not opening after login,Technical
+Unable to upload documents,Technical
+Search feature not working,Technical
+App shows blank screen,Technical
+Unable to join meeting,Technical
+Audio not working during calls,Technical
+Camera permission issue,Technical
+System crashes during payment,Technical
+App shows unknown error message,Technical
+Refund amount is incorrect,Billing
+Charged after free trial ended,Billing
+Payment gateway not responding,Billing
+Need receipt for my payment,Billing
+Double charge on monthly bill,Billing
+Wallet balance not updated,Billing
+Auto debit failed,Billing
+Unexpected charge on my account,Billing
+Payment status shows pending,Billing
+Need help understanding my bill,Billing
+Password reset link expired,Account
+Unable to login using Google account,Account
+Change username request,Account
+Account suspended without reason,Account
+Profile photo not uploading,Account
+Security verification failed,Account
+Unable to access premium features,Account
+Account shows suspicious activity,Account
+Need help recovering my account,Account
+App hangs during startup,Technical
+System timeout error frequently,Technical
+Unable to sync data,Technical
+Crash when opening settings,Technical
+Push notifications delayed,Technical
+Download speed is very slow,Technical
+App UI broken after update,Technical
+Unable to print reports,Technical
+Integration not working properly,Technical
+Server unavailable error,Technical
+Billing address update failed,Billing
+Refund request rejected,Billing
+Incorrect discount applied,Billing
+Charged higher than shown price,Billing
+Need breakdown of charges,Billing
+Payment confirmation not received,Billing
+Late fee charged incorrectly,Billing
+Promo code not applied,Billing
+Subscription downgrade charged extra,Billing
+Billing cycle date changed automatically,Billing
+Email change verification failed,Account
+Account recovery taking too long,Account
+Unable to change password,Account
+Account shows wrong personal details,Account
+Need help setting up account,Account
+Verification code not received,Account
+Multiple accounts created accidentally,Account
+Want to merge two accounts,Account
+Account access denied error,Account
+Login history looks suspicious,Account
