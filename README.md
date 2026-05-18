@@ -31,5 +31,17 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
+## Project Screenshots
+
+### Dashboard Overview
+![Dashboard](screenshots/dashboard-overview.png)
+
+### Bulk Ticket Analysis
+![Bulk Analysis](screenshots/bulk-ticket-analysis.png)
+
+### AI Chat Assistant
+![Chat Assistant](screenshots/chat-analysis.png)
+
+
 ## Author
 Roopesh Chalasani
